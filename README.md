@@ -21,7 +21,7 @@ Automatically sync your Testpad coding solutions to a GitHub repository.
 
 ## ⚙️ Setup
 
-1. Create an empty GitHub repository.
+1. Create an empty Private GitHub repository.
 2. Generate a GitHub Personal Access Token (Classic) with the **repo** permission.
 3. Open the extension popup.
 4. Enter:
