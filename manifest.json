@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "Testpad GitHub Sync",
+  "version": "1.0",
+
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+
+  "host_permissions": [
+    "https://course.testpad.chitkara.edu.in/*",
+    "https://api.github.com/*"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {
+    "default_title": "Testpad GitHub Sync",
+    "default_popup": "popup.html"
+  },
+
+  "content_scripts": [
+    {
+      "matches": [
+        "https://course.testpad.chitkara.edu.in/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ],
+
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "inject.js"
+      ],
+      "matches": [
+        "https://course.testpad.chitkara.edu.in/*"
+      ]
+    }
+  ]
+}

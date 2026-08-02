@@ -1,0 +1,32 @@
+Testpad
+   │
+inject.js
+   │
+content.js
+   │
+background.js
+   │
+GitHub
+
+
+
+The upload flow will be :
+Run Code
+      │
+      ▼
+Test case passed 2/2
+      │
+      ▼
+MutationObserver
+      │
+      ▼
+editor.getValue()
+      │
+      ▼
+Background
+      │
+      ▼
+GitHub REST API
+      │
+      ▼
+Private Repository
